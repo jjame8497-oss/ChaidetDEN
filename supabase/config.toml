@@ -1,0 +1,10 @@
+project_id = "le-verre-inacheve"
+
+[functions.telegram-webhook]
+verify_jwt = false
+
+[functions.admin-notify]
+verify_jwt = true
+
+[functions.order-status-notify]
+verify_jwt = true

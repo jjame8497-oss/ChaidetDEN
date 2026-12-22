@@ -1,0 +1,6 @@
+{
+  "name": "Le Verre Inachevé — Cafe & Order Management",
+  "description": "Full-stack cafe inventory, order management, and Telegram bot ordering dashboard powered by Supabase.",
+  "requestFramePermissions": [],
+  "majorCapabilities": []
+}

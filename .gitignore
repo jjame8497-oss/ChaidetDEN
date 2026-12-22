@@ -1,0 +1,13 @@
+.env
+.env.*
+!.env.example
+node_modules
+node_modules/
+dist
+dist/
+build/
+coverage/
+.wrangler
+.dev.vars
+.DS_Store
+*.log
